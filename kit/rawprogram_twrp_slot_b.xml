@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<!-- Writes TWRP to recovery_b (slot B).
+     NX789J (REDMAGIC 10 Pro / 10S Pro). Partition positions from the phone's own partition table;
+     run check-phone.ps1 first: it stops if your phone's table differs. Never edit these by hand. -->
+<data>
+  <program filename="recovery.img" label="recovery_b" physical_partition_number="4" start_sector="659936" num_partition_sectors="25600" SECTOR_SIZE_IN_BYTES="4096"/>
+</data>
