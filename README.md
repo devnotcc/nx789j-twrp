@@ -9,8 +9,9 @@ Unofficial [TWRP](https://twrp.me) 3.7.1 recovery for the nubia REDMAGIC 10 Pro 
   <img src="screenshots/twrp-advanced.png" width="30%" alt="TWRP advanced menu">
 </p>
 
-> [!IMPORTANT]
-> Needs an **unlocked bootloader**. Unofficial: not made or supported by Team Win, nubia or ZTE.
+> [!WARNING]
+> **Flash at your own risk** — bricks, data loss, dead eFuse, all on you. Read the whole page first.
+> Needs an **unlocked bootloader**. Unofficial — not made or supported by Team Win, nubia or ZTE.
 
 **Download:** [Releases](../../releases) (latest: **2026-09-25**).
 
